@@ -1,0 +1,20 @@
+{
+  "name": "openssl_ocsp_responder",
+  "package": "openssl_ocsp_responder",
+  "version": "1.0.0",
+  "title": "مكتبة openssl_ocsp_responder — مكتبة openssl_ocsp_responder للغة APL للغة APL",
+  "description": "مكتبة openssl_ocsp_responder للغة APL. كلمات عربية للغة APL تلف حزمة openssl_ocsp_responder.",
+  "entry": "openssl_ocsp_responder_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "openssl_ocsp_responder"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "openssl_ocsp_responder"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-openssl_ocsp_responder"
+}
